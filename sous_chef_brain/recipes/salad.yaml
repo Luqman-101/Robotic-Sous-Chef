@@ -1,0 +1,16 @@
+recipe_name: "Simple Salad"
+steps:
+  - step: 1
+    action: fetch
+    ingredient: jar_A
+    label: "Croutons"
+  - step: 2
+    action: fetch
+    ingredient: jar_B
+    label: "Dressing"
+  - step: 3
+    action: fetch
+    ingredient: jar_C
+    label: "Cheese"
+  - step: 4
+    action: cleanup
